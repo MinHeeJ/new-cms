@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Arial, sans-serif; }
+.layout { display:grid; grid-template-columns: 240px 1fr; grid-template-rows: 48px 1fr; min-height:100vh; }
+header { grid-column:1/3; background:#222; color:#fff; padding:12px; }
+header a { color:#fff; margin-right:10px; }
+aside { border-right:1px solid #ddd; padding:12px; overflow:auto; }
+main { padding:16px; }
+textarea, input, select { width:100%; margin:6px 0; padding:8px; }
+button { margin-right:6px; }
+.markdown { border:1px solid #ddd; padding:12px; margin-top:8px; }
